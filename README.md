@@ -25,11 +25,13 @@ src/
     hooks.ts             # Before/After hooks
 ```
 
-## Run it
+## Run locally
+
+Prerequisites: Node.js 20+ and npm.
 
 ```bash
 npm install
-npx playwright install chromium
+npx playwright install chromium   # one time only: installs the test browser
 npm test
 ```
 
@@ -37,6 +39,15 @@ To watch the browser locally:
 
 ```bash
 HEADLESS=false npm test
+```
+
+Works the same in Visual Studio and VS Code — both run the same `npm test`
+command in the terminal. No editor-specific setup is needed to run the suite.
+
+TypeScript practice file in this repo:
+
+```bash
+npx ts-node src/practice/typescript-practice.ts
 ```
 
 ## Why this exists
